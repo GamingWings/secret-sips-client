@@ -3,6 +3,7 @@ version: '3.8'
 services:
   secret-sips-client:
     build:
+      pull: true
       context: .
       dockerfile: Dockerfile
     container_name: secret-sips-client
